@@ -5,14 +5,14 @@
 
 <img align="right" alt="mohsen" width="420px"  src="https://github.com/Mohsen-Parsa11/Mohsen-Parsa11/blob/main/developing.gif">
 
-- 🌱 I’m currently learning **laravel**
+- 🌱 I’m currently learning **Next.js**
  
 - 👯 I’m looking to collaborate on **project**
 - 😎 I'm in 3th semester of computer science in Herat University
 
 - 👨‍💻 All of my projects are available at <a href="https://github.com/Mohsen-parsa11">here</a>
 
-- 💬 Ask me about **javascript, php**
+- 💬 Ask me about **Javascript, React, Next.js**
 
 - 📫 How to reach me **mohsenp249@gmail.com**
 
