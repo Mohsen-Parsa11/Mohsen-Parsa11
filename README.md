@@ -8,7 +8,7 @@
 - 🌱 I’m currently learning **Next.js**
  
 - 👯 I’m looking to collaborate on **project**
-- 😎 I'm in 3th semester of computer science in Herat University
+- 😎 I'm in 6th semester of computer science in Herat University
 
 - 👨‍💻 All of my projects are available at <a href="https://github.com/Mohsen-parsa11">here</a>
 
