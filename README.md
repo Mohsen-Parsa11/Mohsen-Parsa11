@@ -1,18 +1,18 @@
 <img src="https://github.com/Mohsen-Parsa11/Mohsen-Parsa11/blob/main/development.gif" width="100%" object-fit="fill"  alt="header">
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=mohsen-parsa11&label=Profile%20views&color=0e75b6&style=flat" alt="mohsen-parsa11" /> </p>
 <h1 align="center">Hi there👋, I'm Mohsen Parsa</h1>
-<h2 align="center" >A passionate frontend developer from Afghanistan</h2>
+<h2 align="center" >A passionate full stack developer from Afghanistan</h2>
 
 <img align="right" alt="mohsen" width="420px"  src="https://github.com/Mohsen-Parsa11/Mohsen-Parsa11/blob/main/developing.gif">
 
-- 🌱 I’m currently learning **Next.js**
+- 🌱 I’m currently learning **Nest.js**
  
 - 👯 I’m looking to collaborate on **project**
-- 😎 I'm in 6th semester of computer science in Herat University
+- 😎 I'm in 7th semester of computer science in Herat University
 
 - 👨‍💻 All of my projects are available at <a href="https://github.com/Mohsen-parsa11">here</a>
 
-- 💬 Ask me about **Javascript, React, Next.js**
+- 💬 Ask me about **Javascript, React, Next.js, Express.js, Nest.js**
 
 - 📫 How to reach me **mohsenp249@gmail.com**
 
